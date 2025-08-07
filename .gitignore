@@ -1,0 +1,51 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# SQLite database
+db.sqlite3
+
+# Django migrations
+**/migrations/
+!*/migrations/__init__.py
+
+# VSCode settings
+.vscode/
+
+# Virtual environment
+myenv/
+env/
+ENV/
+
+# Secret or environment files
+*.env
+.env.*
+
+# Logs
+*.log
+
+# Static files (optional if you collect them)
+staticfiles/
+static/
+
+# Media files (user uploads)
+media/
+
+# Pytest cache
+.pytest_cache/
+
+# MyPy
+.mypy_cache/
+
+# Coverage reports
+htmlcov/
+.coverage
+.coverage.*
+
+# pip-tools
+*.txt~  # backup files
+
+# System files
+.DS_Store
+Thumbs.db

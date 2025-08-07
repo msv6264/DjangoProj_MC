@@ -1,0 +1,17 @@
+{
+  "folders": [
+    {
+      "path": "../../../../../../../Web_dev_projects"
+    },
+    {
+      "path": "../../../../pharmacy_OS"
+    },
+    {
+      "path": "../../.."
+    }
+  ],
+  "settings": {
+    "git.ignoreLimitWarning": true,
+    "liveServer.settings.multiRootWorkspaceName": "MRECW"
+  }
+}

@@ -1,0 +1,23 @@
+<!-- <a href="{% url 'aboutUs' %}">About Us</a> <br>
+<a href="{% url 'service' %}">Service</a> <br>
+<a href="{% url 'contactUs' %}">Contact Us</a> <br>  -->
+
+<!-- Jinja pattern -->
+<!-- Name = {{name}} <br>
+Roll.no = {{sId}} <br>
+Email id = {{emailId}} <br>
+Phone no = {{phNo}} -->
+
+<h1>Welcome to Home page</h1>
+
+<!-- Adding 2 num's -->
+<form action="{% url 'simpleInterest' %}" method="POST">
+    {% csrf_token %}
+    <label for="fname">Enter principal amount:</label>
+    <input type="number" id="fname" name="PI"><br><br>
+    <label for="lname">Enter rate of interest:</label>
+    <input type="number" id="lname" name="time"><br><br>
+    <label for="lname">Enter time period:</label>
+    <input type="number" id="lname" name="ROI"><br><br>
+    <input type="submit" value="Submit">
+</form>
